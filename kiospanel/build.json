@@ -1,0 +1,10 @@
+{
+  "platform": "android",
+  "kind": "expo",
+  "name": "LYNZ STORE",
+  "slug": "lynz-store",
+  "package": "com.lynzstore.app",
+  "bundle": "com.lynzstore.app",
+  "versionCode": 1,
+  "keySha256": "BC:3C:99:97:5C:58:14:63:CA:40:0A:82:5B:30:9A:73:C8:79:C3:25:44:9C:C8:62:F2:53:14:B1:60:0D:80:42"
+}
